@@ -262,4 +262,505 @@
           <span>Pesanan</span>
           <span id="cart-count" class="cart-badge">0</span>
         </a>
-        <a href="#kontak" class
+        <a href="#kontak" class="btn btn--primary btn--sm nav-cta-desktop">Pesan Sekarang</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu navigasi">
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">UMKM Sangrai Lokal • Sejak 2019</span>
+          <h1>Seduhan Kopi Nusantara &amp; Roti Hangat Setiap Pagi</h1>
+          <p class="lead">
+            Kami menyangrai biji kopi pilihan langsung dari petani lokal dalam batch kecil dan memanggang roti artisan tanpa pengawet untuk menemani hari Anda.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#produk" class="btn btn--primary">Jelajahi Menu &amp; Biji Kopi</a>
+            <a href="#tentang" class="btn btn--secondary">Kenali Cerita Kami</a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-stat"><strong>100%</strong><span>Biji Kopi Petani Lokal</span></div>
+            <div class="hero-stat"><strong>Batch Kecil</strong><span>Disangrai Segar Tiap Pekan</span></div>
+            <div class="hero-stat"><strong>4.9 / 5</strong><span>Penilaian Pelanggan Tetap</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/hero-kedai.jpg" alt="Barista sedang menyeduh kopi pour-over di meja kayu kedai Kopi Tumbuh" width="1376" height="768">
+        </div>
+      </div>
+    </section>
+
+    <section id="keunggulan" class="section section--sand" aria-labelledby="keunggulan-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Mengapa Memilih Kami</span>
+          <h2 id="keunggulan-title">Kualitas Terjaga dari Kebun hingga Cangkir Anda</h2>
+          <p class="lead">Setiap produk kami siapkan dengan standar rasa yang konsisten, transparan asal-usulnya, dan ramah di kantong.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🌱</div>
+            <h3>Kemitraan Petani Langsung</h3>
+            <p>Biji Arabika dan Robusta kami serap langsung dari petani di Gayo, Toraja, dan Flores dengan harga panen yang adil.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🔥</div>
+            <h3>Sangrai Segar Sesuai Pesanan</h3>
+            <p>Profil sangrai medium hingga gelap kami olah setiap minggu agar aroma karamel dan cokelat alaminya tetap utuh saat tiba di rumah Anda.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">🥐</div>
+            <h3>Roti Artisan Tanpa Pengawet</h3>
+            <p>Croissant dan roti kayu manis dipanggang setiap pukul 06.00 pagi menggunakan mentega asli dan ragi alami.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="section" aria-labelledby="tentang-title">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="assets/images/tentang-sangrai.jpg" alt="Biji kopi yang baru selesai disangrai sedang didinginkan di wadah kuningan" width="1200" height="896">
+        </div>
+        <div>
+          <span class="eyebrow">Cerita Kopi Tumbuh</span>
+          <h2 id="tentang-title">Bermula dari Mesin Sangrai Kecil untuk Komunitas Sekitar</h2>
+          <p>Kopi Tumbuh berdiri sebagai usaha rumahan pada 2019 dengan satu tujuan sederhana: menghadirkan kopi spesialti Nusantara yang mudah dinikmati siapa saja tanpa harus rumit.</p>
+          <p>Kini kami melayani pelanggan harian di kedai, pengiriman biji kopi ke seluruh Indonesia, serta paket konsumsi rapat kantor dan acara keluarga.</p>
+          <ul class="about-list">
+            <li><span class="about-check" aria-hidden="true">✓</span><span>Gratis penggilingan biji sesuai alat seduh Anda (V60, Tubruk, Espresso, atau French Press).</span></li>
+            <li><span class="about-check" aria-hidden="true">✓</span><span>Tersedia kemasan ramah lingkungan dan layanan isi ulang untuk pelanggan kedai.</span></li>
+            <li><span class="about-check" aria-hidden="true">✓</span><span>Menerima pesanan khusus hampers UMKM dan suguhan rapat minimal H-1.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="produk" class="section section--sand" aria-labelledby="produk-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Katalog Pilihan</span>
+          <h2 id="produk-title">Menu Kedai &amp; Biji Kopi Siap Kirim</h2>
+          <p class="lead">Pilih kategori di bawah untuk menyaring menu, lalu tambahkan ke daftar pesanan Anda.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter kategori produk">
+          <button type="button" class="filter-btn" data-filter="semua" aria-pressed="true">Semua Menu</button>
+          <button type="button" class="filter-btn" data-filter="biji-kopi" aria-pressed="false">Biji Kopi</button>
+          <button type="button" class="filter-btn" data-filter="minuman" aria-pressed="false">Minuman Kedai</button>
+          <button type="button" class="filter-btn" data-filter="roti" aria-pressed="false">Roti Artisan</button>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card" data-category="biji-kopi">
+            <img class="product-img" src="assets/images/produk-biji-kopi.jpg" alt="Kemasan pouch kertas kraft berisi biji kopi Arabika Gayo" width="1200" height="896">
+            <div class="product-body">
+              <span class="product-tag">Biji Kopi • 250g</span>
+              <h3>Arabika Gayo Pantan Musara</h3>
+              <p class="product-desc">Catatan rasa cokelat hitam, gula aren, dan jeruk segar. Cocok untuk seduh manual maupun kopi susu.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp85.000</span>
+                <button type="button" class="btn btn--primary btn--sm add-to-cart-btn" data-id="gayo-250" data-name="Arabika Gayo 250g" data-price="85000">+ Tambah</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="minuman">
+            <img class="product-img" src="assets/images/hero-kedai.jpg" alt="Seduhan kopi susu gula aren di meja bar Kopi Tumbuh" width="1376" height="768">
+            <div class="product-body">
+              <span class="product-tag">Minuman • 250ml / 1 Liter</span>
+              <h3>Kopi Susu Gula Aren Tumbuh</h3>
+              <p class="product-desc">Perpaduan espresso ganda racikan rumah, susu segar, dan sirup gula aren organik yang seimbang.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp24.000</span>
+                <button type="button" class="btn btn--primary btn--sm add-to-cart-btn" data-id="kopsu-aren" data-name="Kopi Susu Gula Aren" data-price="24000">+ Tambah</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="roti">
+            <img class="product-img" src="assets/images/produk-kopi-roti.jpg" alt="Croissant mentega renyah dan roti gulung kayu manis hangat" width="1200" height="896">
+            <div class="product-body">
+              <span class="product-tag">Roti Artisan • Isi 2</span>
+              <h3>Paket Croissant &amp; Cinnamon Roll</h3>
+              <p class="product-desc">Berlapis renyah di luar dan lembut di dalam, dipanggang segar setiap pagi dengan kayu manis pilihan.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp48.000</span>
+                <button type="button" class="btn btn--primary btn--sm add-to-cart-btn" data-id="paket-roti" data-name="Paket Croissant & Cinnamon Roll" data-price="48000">+ Tambah</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="biji-kopi">
+            <img class="product-img" src="assets/images/tentang-sangrai.jpg" alt="Biji kopi sangrai Flores Bajawa dengan warna cokelat merata" width="1200" height="896">
+            <div class="product-body">
+              <span class="product-tag">Biji Kopi • 250g</span>
+              <h3>House Blend Nusantara</h3>
+              <p class="product-desc">Campuran 70% Arabika Jawa dan 30% Robusta Temanggung. Kental, wangi kacang panggang, minim asam.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp75.000</span>
+                <button type="button" class="btn btn--primary btn--sm add-to-cart-btn" data-id="blend-250" data-name="House Blend Nusantara 250g" data-price="75000">+ Tambah</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="minuman">
+            <img class="product-img" src="assets/images/produk-biji-kopi.jpg" alt="Botol kopi cold brew dan cangkir espresso siap saji" width="1200" height="896">
+            <div class="product-body">
+              <span class="product-tag">Minuman • Botol 1 Liter</span>
+              <h3>Es Kopi Susu Botol 1 Liter</h3>
+              <p class="product-desc">Praktis untuk stok kulkas di rumah atau sajian bersama rekan kerja. Tahan hingga 5 hari di lemari pendingin.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp88.000</span>
+                <button type="button" class="btn btn--primary btn--sm add-to-cart-btn" data-id="kopsu-1l" data-name="Es Kopi Susu 1 Liter" data-price="88000">+ Tambah</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="roti">
+            <img class="product-img" src="assets/images/produk-kopi-roti.jpg" alt="Paket hampers kopi dan roti artisan untuk bingkisan acara" width="1200" height="896">
+            <div class="product-body">
+              <span class="product-tag">Paket Hampers UMKM</span>
+              <h3>Bingkisan Pagi Tumbuh</h3>
+              <p class="product-desc">Berisi 1 pouch biji kopi 250g, 2 roti artisan pilihan, dan kartu ucapan personal untuk rekan atau keluarga.</p>
+              <div class="product-footer">
+                <span class="product-price">Rp135.000</span>
+                <button type="button" class="btn btn--primary btn--sm add-to-cart-btn" data-id="hampers-pagi" data-name="Bingkisan Pagi Tumbuh" data-price="135000">+ Tambah</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimoni" class="section" aria-labelledby="testimoni-title">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Kata Pelanggan</span>
+          <h2 id="testimoni-title">Dipercaya Warga Sekitar &amp; Penikmat Kopi Rumahan</h2>
+        </div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card">
+            <p class="testimonial-quote">“Biji Gayo-nya selalu datang masih harum karena baru disangrai. Bisa minta digiling khusus untuk V60 di rumah, rasanya konsisten tiap bulan.”</p>
+            <footer class="testimonial-author">Raka Pratama<span class="testimonial-role">Pelanggan Biji Kopi Bulanan</span></footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p class="testimonial-quote">“Kami sering pesan paket kopi 1 liter dan croissant untuk rapat tim pagi hari. Pengantaran tepat waktu dan rotinya masih hangat.”</p>
+            <footer class="testimonial-author">Sinta Dewi<span class="testimonial-role">Koordinator Acara Kantor</span></footer>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <p class="testimonial-quote">“Suasana kedainya tenang untuk kerja, harganya bersahabat, dan baristanya ramah menjelaskan karakter rasa tiap biji kopi.”</p>
+            <footer class="testimonial-author">Bagas Nugroho<span class="testimonial-role">Pekerja Lepas &amp; Pelanggan Kedai</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section section--sand" aria-labelledby="kontak-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Pesan &amp; Konsultasi</span>
+          <h2 id="kontak-title">Kirim Pesanan atau Tanya Stok Biji Kopi</h2>
+          <p class="lead">Lengkapi formulir berikut untuk pemesanan antar, pengambilan di kedai, atau konsultasi paket acara UMKM.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info-card" aria-label="Informasi kedai dan jam operasional">
+            <h3>Kunjungi Kedai Kami</h3>
+            <p>Datang langsung untuk mencicipi seduhan harian atau berdiskusi tentang kebutuhan kopi usaha Anda.</p>
+            <ul class="info-list">
+              <li><strong>Alamat Kedai</strong>Jl. Jenderal Sudirman No. 48, Balikpapan, Kalimantan Timur</li>
+              <li><strong>Jam Operasional</strong>Senin – Minggu, pukul 07.00 – 21.30 WITA</li>
+              <li><strong>WhatsApp &amp; Pemesanan</strong>+62 812-3456-7890</li>
+              <li><strong>Email Kemitraan</strong>halo@kopitumbuh.id</li>
+            </ul>
+          </aside>
+
+          <div class="order-form-card">
+            <div class="cart-summary-box" aria-live="polite">
+              <div class="cart-summary-header">
+                <span>Daftar Pesanan Dipilih</span>
+                <span id="cart-total">Rp0</span>
+              </div>
+              <ul id="cart-items-list" class="cart-items-list"></ul>
+            </div>
+
+            <form id="order-form" novalidate>
+              <div class="form-group">
+                <label for="customer-name">Nama Lengkap <span aria-hidden="true">*</span></label>
+                <input type="text" id="customer-name" name="customerName" class="form-control" placeholder="Contoh: Nadia Putri" required autocomplete="name">
+                <span class="form-error">Mohon masukkan nama lengkap Anda (minimal 2 huruf).</span>
+              </div>
+
+              <div class="form-group">
+                <label for="customer-contact">Nomor WhatsApp atau Email <span aria-hidden="true">*</span></label>
+                <input type="text" id="customer-contact" name="customerContact" class="form-control" placeholder="Contoh: 081234567890 atau nama@email.com" required>
+                <span class="form-error">Mohon masukkan nomor WhatsApp atau alamat email yang valid.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="service-type">Jenis Layanan <span aria-hidden="true">*</span></label>
+                <select id="service-type" name="serviceType" class="form-control" required>
+                  <option value="">-- Pilih layanan --</option>
+                  <option value="ambil-kedai">Ambil Sendiri di Kedai</option>
+                  <option value="antar-kurir">Pesan Antar (Dalam Kota / Ekspedisi)</option>
+                  <option value="hampers-acara">Pesanan Hampers / Konsumsi Rapat</option>
+                  <option value="grosir-mitra">Kemitraan Biji Kopi (Kafe / Kantor)</option>
+                </select>
+                <span class="form-error">Mohon pilih salah satu jenis layanan.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="order-notes">Catatan Tambahan (Opsional)</label>
+                <textarea id="order-notes" name="orderNotes" class="form-control" rows="3" placeholder="Contoh: Minta giling halus untuk mesin espresso, atau alamat pengiriman lengkap."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn--primary" style="width: 100%;">Kirim Permintaan Pesanan</button>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#beranda" class="footer-brand">Kopi Tumbuh</a>
+          <p style="margin: 0; max-width: 340px; color: #C9BBAE;">UMKM sangrai kopi Nusantara dan roti artisan yang tumbuh bersama petani lokal serta komunitas sekitar.</p>
+        </div>
+        <div>
+          <h3 style="color: #FFFFFF; font-size: 1rem;">Navigasi Cepat</h3>
+          <ul class="footer-links">
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#keunggulan">Keunggulan</a></li>
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#produk">Menu &amp; Produk</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="color: #FFFFFF; font-size: 1rem;">Layanan Pelanggan</h3>
+          <ul class="footer-links">
+            <li><a href="#testimoni">Testimoni Pelanggan</a></li>
+            <li><a href="#kontak">Formulir Pemesanan</a></li>
+            <li><a href="#kontak">Kemitraan Biji Kopi</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kopi Tumbuh UMKM. Seluruh hak cipta dilindungi.</span>
+        <span>Dibangun dengan HTML semantik, CSS responsif, dan JavaScript aksesibel.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-notification" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const menuToggle = document.getElementById('menu-toggle');
+      const navLinks = document.getElementById('primary-nav');
+
+      if (menuToggle && navLinks) {
+        const toggleMenu = (forceClose = false) => {
+          const isOpen = forceClose ? false : !navLinks.classList.contains('is-open');
+          navLinks.classList.toggle('is-open', isOpen);
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+          menuToggle.setAttribute('aria-label', isOpen ? 'Tutup menu navigasi' : 'Buka menu navigasi');
+        };
+
+        menuToggle.addEventListener('click', () => toggleMenu());
+        navLinks.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => toggleMenu(true));
+        });
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && navLinks.classList.contains('is-open')) {
+            toggleMenu(true);
+            menuToggle.focus();
+          }
+        });
+      }
+
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const productCards = document.querySelectorAll('.product-card');
+
+      filterButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const selectedCategory = button.dataset.filter;
+          filterButtons.forEach((btn) => btn.setAttribute('aria-pressed', String(btn === button)));
+          productCards.forEach((card) => {
+            const shouldShow = selectedCategory === 'semua' || card.dataset.category === selectedCategory;
+            card.hidden = !shouldShow;
+          });
+        });
+      });
+
+      const cart = new Map();
+      const cartBadge = document.getElementById('cart-count');
+      const cartItemsList = document.getElementById('cart-items-list');
+      const cartTotalEl = document.getElementById('cart-total');
+      const toastEl = document.getElementById('toast-notification');
+      let toastTimer = null;
+
+      const formatRupiah = (angka) => new Intl.NumberFormat('id-ID', {
+        style: 'currency', currency: 'IDR', minimumFractionDigits: 0
+      }).format(angka);
+
+      const showToast = (message) => {
+        if (!toastEl) return;
+        toastEl.textContent = message;
+        toastEl.classList.add('is-visible');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('is-visible'), 2800);
+      };
+
+      const updateQuantity = (id, delta) => {
+        const existing = cart.get(id);
+        if (!existing) return;
+        existing.qty += delta;
+        if (existing.qty <= 0) cart.delete(id);
+        renderCart();
+      };
+
+      const renderCart = () => {
+        let totalItems = 0;
+        let totalPrice = 0;
+        cart.forEach((item) => {
+          totalItems += item.qty;
+          totalPrice += item.price * item.qty;
+        });
+
+        if (cartBadge) cartBadge.textContent = String(totalItems);
+        if (cartTotalEl) cartTotalEl.textContent = formatRupiah(totalPrice);
+        if (!cartItemsList) return;
+
+        if (cart.size === 0) {
+          cartItemsList.innerHTML = '<li style="color: var(--text-umber); font-size: 0.9rem;">Belum ada produk dipilih. Klik "+ Tambah" pada menu di atas atau langsung isi formulir di bawah.</li>';
+          return;
+        }
+
+        cartItemsList.innerHTML = '';
+        cart.forEach((item, id) => {
+          const li = document.createElement('li');
+          li.className = 'cart-item-row';
+
+          const infoSpan = document.createElement('span');
+          infoSpan.textContent = `${item.name} (${formatRupiah(item.price)})`;
+
+          const controls = document.createElement('div');
+          controls.className = 'qty-controls';
+
+          const decBtn = document.createElement('button');
+          decBtn.type = 'button';
+          decBtn.className = 'qty-btn';
+          decBtn.textContent = '−';
+          decBtn.setAttribute('aria-label', `Kurangi jumlah ${item.name}`);
+          decBtn.addEventListener('click', () => updateQuantity(id, -1));
+
+          const qtyText = document.createElement('span');
+          qtyText.textContent = String(item.qty);
+          qtyText.style.minWidth = '18px';
+          qtyText.style.textAlign = 'center';
+
+          const incBtn = document.createElement('button');
+          incBtn.type = 'button';
+          incBtn.className = 'qty-btn';
+          incBtn.textContent = '+';
+          incBtn.setAttribute('aria-label', `Tambah jumlah ${item.name}`);
+          incBtn.addEventListener('click', () => updateQuantity(id, 1));
+
+          controls.append(decBtn, qtyText, incBtn);
+          li.append(infoSpan, controls);
+          cartItemsList.appendChild(li);
+        });
+      };
+
+      document.querySelectorAll('.add-to-cart-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          const name = btn.dataset.name;
+          const price = Number(btn.dataset.price);
+          if (cart.has(id)) cart.get(id).qty += 1;
+          else cart.set(id, { id, name, price, qty: 1 });
+          renderCart();
+          showToast(`${name} ditambahkan ke daftar pesanan.`);
+        });
+      });
+
+      renderCart();
+
+      const orderForm = document.getElementById('order-form');
+      const formStatus = document.getElementById('form-status');
+
+      const setFieldError = (inputEl, hasError) => {
+        const group = inputEl.closest('.form-group');
+        if (!group) return;
+        group.classList.toggle('has-error', hasError);
+        inputEl.setAttribute('aria-invalid', String(hasError));
+      };
+
+      if (orderForm) {
+        orderForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+          const nameInput = document.getElementById('customer-name');
+          const contactInput = document.getElementById('customer-contact');
+          const serviceSelect = document.getElementById('service-type');
+          const notesInput = document.getElementById('order-notes');
+
+          let isValid = true;
+          if (!nameInput.value.trim() || nameInput.value.trim().length < 2) {
+            setFieldError(nameInput, true); isValid = false;
+          } else setFieldError(nameInput, false);
+
+          const contactVal = contactInput.value.trim();
+          const isPhoneOrEmail = /^(\+?\d{9,15}|[^\s@]+@[^\s@]+\.[^\s@]+)$/.test(contactVal.replace(/[\s-]/g, ''));
+          if (!contactVal || !isPhoneOrEmail) {
+            setFieldError(contactInput, true); isValid = false;
+          } else setFieldError(contactInput, false);
+
+          if (!serviceSelect.value) {
+            setFieldError(serviceSelect, true); isValid = false;
+          } else setFieldError(serviceSelect, false);
+
+          if (!isValid) {
+            formStatus.className = 'form-status';
+            formStatus.style.display = 'none';
+            const firstInvalid = orderForm.querySelector('.has-error .form-control');
+            if (firstInvalid) firstInvalid.focus();
+            return;
+          }
+
+          const customerName = nameInput.value.trim();
+          const serviceLabel = serviceSelect.options[serviceSelect.selectedIndex].text;
+          let orderSummaryText = '';
+          if (cart.size > 0) {
+            const itemsDesc = Array.from(cart.values()).map((item) => `${item.name} x${item.qty}`).join(', ');
+            orderSummaryText = ` Pesanan Anda (${itemsDesc}) dengan total ${cartTotalEl.textContent} telah kami catat.`;
+          }
+
+          formStatus.textContent = `Terima kasih, ${customerName}! Permintaan "${serviceLabel}" berhasil dikirim.${orderSummaryText} Tim Kopi Tumbuh akan menghubungi Anda melalui ${contactVal} dalam waktu maksimal 15 menit pada jam operasional.`;
+          formStatus.className = 'form-status is-success';
+          formStatus.style.display = 'block';
+
+          orderForm.reset();
+          notesInput.value = '';
+          cart.clear();
+          renderCart();
+          showToast('Pesanan berhasil dikirim!');
+        });
+
+        orderForm.querySelectorAll('.form-control').forEach((input) => {
+          input.addEventListener('input', () => setFieldError(input, false));
+        });
+      }
+    });
+  </script>
+</body>
+</html>
